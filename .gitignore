@@ -118,3 +118,6 @@ tc_python_service.log
 # Local synthetic benchmark environment and outputs
 .venv-toy/
 toy-output/
+
+# Outputs of the analysis scripts
+results/

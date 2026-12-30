@@ -1,5 +1,19 @@
 # Changelog
 
+## Unreleased
+
+- Add the scripts behind the analyses added in the manuscript revision:
+  `scripts/baseline_benchmark.py` (comparison with plain EHVI, NSGA-II,
+  filter-then-optimize and random search), `scripts/composition_drift_check.py`
+  (property rankings at the measured compositions),
+  `scripts/lattice_parameter_vegard.py` (Vegard's-law lattice parameters and
+  misfit), `scripts/meltpool_tcam_vs_flow3d.py` (TCAM vs FLOW-3D melt pools) and
+  `scripts/yield_strength_1000C.py` (Thermo-Calc yield strength at 1000 °C for
+  the literature comparison).
+- Add their input data: `data/alloys_A1_A5.csv` (target and measured
+  compositions, XRD lattice parameters) and `data/meltpool_tcam_vs_flow3d.csv`.
+- Ignore the `results/` folder the scripts write to.
+
 ## v0.1.3 (2026-11-02)
 
 - Compute the Young's modulus objective with the ORB v2 interatomic potential
