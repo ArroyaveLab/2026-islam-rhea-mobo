@@ -29,7 +29,7 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "results" / "revision"
 
 A_BCC = {"Nb": 3.3004, "Mo": 3.147, "Ta": 3.3013, "W": 3.1652}  # Angstrom
-A_B2 = 3.175  # Angstrom, CoHf B2
+A_B2 = 3.16  # Angstrom, reported for binary CoHf B2 (Panina et al., 2022)
 REFRACTORY = list(A_BCC)
 
 # Table D.8: the 17 non-dominated compositions (mole fractions Nb, Mo, Ta, W, Co, Hf)
